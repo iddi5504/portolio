@@ -1,5 +1,17 @@
 [
     {
+        "title": "GeoMech",
+        "description": "A Flutter engineering app for drilling teams that predicts optimal mud weight, pore pressure and fracture pressure gradients to support safe, cost-effective well planning.",
+        "tech": [
+            "Flutter",
+            "Dart",
+            "Data Visualization"
+        ],
+        "code": "",
+        "live": "",
+        "images": []
+    },
+    {
         "title": "MoneyBridge",
         "description": "Recieve paypal, remitly, bank and other payments directly to your mobile money account.",
         "tech": [

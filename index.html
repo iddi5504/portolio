@@ -3,16 +3,19 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Iddi Yakubu - Full Stack Developer</title>
+    <title>Iddi Yakubu - Frontend Engineer</title>
     <meta
       name="description"
-      content="Iddi Yakubu - Full Stack Developer. Laravel, PHP, Vue 3, Next, Nuxt, Docker, TypeScript, testing and CI/CD."
+      content="Iddi Yakubu - Frontend Engineer specializing in TypeScript, React, Flutter and Vue. Building accessible, performant web and cross-platform UIs, with Laravel backend experience and open-source contributions."
     />
     <script>
       window.tailwind = { config: { darkMode: "media" } };
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="icon" href="./assets/ai-headshot-2.jpeg" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%234f46e5'/%3E%3Ctext x='50' y='68' font-size='46' font-family='Arial, sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EIY%3C/text%3E%3C/svg%3E"
+    />
     <style>
       html {
         scroll-behavior: smooth;
@@ -30,15 +33,16 @@
         class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4"
       >
         <a href="#home" class="flex items-center gap-3">
-          <img
-            src="./assets/ai-headshot-2.jpeg"
-            alt=""
-            class="w-10 h-10 rounded-full object-cover"
-          />
+          <div
+            class="w-10 h-10 rounded-full bg-gradient-to-br from-indigo-500 to-indigo-700 flex items-center justify-center text-white font-bold text-sm"
+            aria-hidden="true"
+          >
+            IY
+          </div>
           <div>
             <div class="text-lg font-semibold text-indigo-600">Iddi Yakubu</div>
             <div class="text-xs text-gray-600 dark:text-gray-300">
-              Full Stack Developer
+              Frontend Engineer
             </div>
           </div>
         </a>
@@ -90,7 +94,7 @@
               Iddi Yakubu
             </h1>
             <p class="text-lg text-gray-700 dark:text-gray-300 mb-6">
-              I build developer-facing platforms, documentation systems, and content-driven applications with a focus on clarity, performance, and scalability. Experienced with Next.js, React, Vue, MDX workflows, Laravel backend systems, and CI/CD pipelines that automate content and deployment processes. 
+              I build accessible, performant frontend interfaces with TypeScript, React, Vue and Flutter — from web apps to cross-platform engineering tools. Recent work includes GeoMech, a Flutter app used by drilling engineers to predict mud weight, pore pressure and fracture pressure, plus a merged bug-fix contribution to Supabase. On the backend I work in Laravel, and I run CI/CD pipelines that keep releases fast and safe.
             </p>
             <div class="flex flex-wrap gap-4">
               <a
@@ -108,28 +112,31 @@
               class="mt-6 flex gap-3 flex-wrap text-sm text-gray-600 dark:text-gray-300"
             >
               <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
-                >Laravel</span
-              >
-              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
-                >Vue 3</span
-              >
-              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
-                >Nuxt</span
-              >
-              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
-                >Next</span
+                >TypeScript</span
               >
               <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
                 >React</span
               >
               <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
+                >Flutter</span
+              >
+              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
+                >Vue 3</span
+              >
+              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
+                >Next</span
+              >
+              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
+                >Nuxt</span
+              >
+              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
+                >Accessibility</span
+              >
+              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
+                >REST APIs</span
+              >
+              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
                 >Docker</span
-              >
-              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
-                >TypeScript</span
-              >
-              <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
-                >Testing</span
               >
               <span class="px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800"
                 >CI/CD</span
@@ -139,25 +146,37 @@
 
           <div class="relative">
             <div
-              class="rounded-xl overflow-hidden shadow-xl bg-gradient-to-tr from-indigo-50 to-white dark:from-indigo-900/40 dark:to-transparent p-6"
+              class="rounded-xl overflow-hidden shadow-xl bg-gray-900"
             >
-              <img
-                src="./assets/ai-headshot-2.jpeg"
-                alt="Iddi"
-                class="h-64 m-auto object-fit rounded-lg mb-4"
-              />
-              <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2 px-4 py-3 bg-gray-800">
+                <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
+                <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                <span class="ml-2 text-xs text-gray-400 font-mono"
+                  >profile.ts</span
+                >
+              </div>
+              <pre
+                class="p-6 text-sm font-mono text-gray-200 overflow-x-auto"
+              ><code><span class="text-purple-400">const</span> <span class="text-sky-300">engineer</span> = {
+  name: <span class="text-green-300">"Iddi Yakubu"</span>,
+  role: <span class="text-green-300">"Frontend Engineer"</span>,
+  stack: [<span class="text-green-300">"TypeScript"</span>, <span class="text-green-300">"React"</span>, <span class="text-green-300">"Flutter"</span>, <span class="text-green-300">"Vue"</span>],
+  focus: [<span class="text-green-300">"accessibility"</span>, <span class="text-green-300">"performance"</span>],
+  openSource: <span class="text-orange-300">true</span>,
+};</code></pre>
+              <div
+                class="flex items-center justify-between px-6 py-4 bg-gray-800/60 border-t border-gray-700"
+              >
                 <div>
-                  <div class="text-sm text-gray-500 dark:text-gray-300">
+                  <div class="text-xs text-gray-300">
                     Currently available for freelance and remote roles
                   </div>
-                  <div class="font-medium mt-1">
+                  <div class="text-sm font-medium text-white mt-1">
                     Open to contracts and full-time
                   </div>
                 </div>
-                <div class="text-xs text-gray-500 dark:text-gray-400">
-                  Based in Accra, Ghana
-                </div>
+                <div class="text-xs text-gray-400">Based in Accra, Ghana</div>
               </div>
             </div>
           </div>
@@ -205,12 +224,15 @@
             <div
               class="p-6 rounded-lg bg-gray-50 dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm"
             >
-              <h3 class="font-semibold mb-2">Frontend - Vue 3,React, Next & Nuxt</h3>
+              <h3 class="font-semibold mb-2">Frontend - React, TypeScript, Vue & Next</h3>
               <p class="text-sm text-gray-600 dark:text-gray-300 mb-3">
-                Component driven UI, state management, SSR and static site
-                generation with Nuxt,Next and Vue.
+                Component driven, accessible UI, state management, SSR and
+                static site generation with React, Next, Nuxt and Vue.
               </p>
               <div class="flex flex-wrap gap-2 text-xs">
+                <span class="px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded"
+                  >Hooks</span
+                >
                 <span class="px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded"
                   >Composition API</span
                 >
@@ -222,6 +244,34 @@
                 >
                 <span class="px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded"
                   >Tanstack</span
+                >
+                <span class="px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded"
+                  >Accessibility (a11y)</span
+                >
+              </div>
+            </div>
+
+            <div
+              class="p-6 rounded-lg bg-gray-50 dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm"
+            >
+              <h3 class="font-semibold mb-2">Flutter & Cross-platform</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-3">
+                Building cross-platform engineering tools with Flutter and
+                Dart, including GeoMech, used by drilling engineers for
+                pressure and mud-weight modeling.
+              </p>
+              <div class="flex flex-wrap gap-2 text-xs">
+                <span class="px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded"
+                  >Flutter</span
+                >
+                <span class="px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded"
+                  >Dart</span
+                >
+                <span class="px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded"
+                  >State Management</span
+                >
+                <span class="px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded"
+                  >Data Visualization</span
                 >
               </div>
             </div>
@@ -316,6 +366,9 @@
                 <span class="px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded"
                   >Monitoring</span
                 >
+                <span class="px-2 py-1 bg-gray-100 dark:bg-gray-700 rounded"
+                  >Open Source</span
+                >
               </div>
             </div>
           </div>
@@ -352,25 +405,46 @@
           class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 items-center"
         >
           <div class="md:col-span-1">
-            <img
-              src="./assets/gif.gif"
-              alt="About"
-              class="rounded-lg w-full object-cover shadow"
-            />
+            <div
+              class="rounded-lg w-full h-full bg-gradient-to-br from-indigo-50 to-white dark:from-indigo-900/30 dark:to-gray-800 border border-gray-100 dark:border-gray-700 shadow p-6 flex flex-col justify-center gap-5"
+            >
+              <div>
+                <div class="text-3xl font-bold text-indigo-600">2018</div>
+                <div class="text-sm text-gray-600 dark:text-gray-300">
+                  Building professionally since
+                </div>
+              </div>
+              <div>
+                <div class="text-3xl font-bold text-indigo-600">6+</div>
+                <div class="text-sm text-gray-600 dark:text-gray-300">
+                  Production products shipped
+                </div>
+              </div>
+              <div>
+                <div class="text-3xl font-bold text-indigo-600">OSS</div>
+                <div class="text-sm text-gray-600 dark:text-gray-300">
+                  Contributor — merged fix in Supabase
+                </div>
+              </div>
+            </div>
           </div>
           <div class="md:col-span-2">
             <h2 class="text-2xl font-bold mb-3">About me</h2>
             <p class="text-gray-700 dark:text-gray-300 mb-4">
-              I build end-to-end products with a pragmatic engineering approach.
-              My work covers backend architecture, frontend engineering and
-              platform automation. I prioritize clarity, testing and repeatable
-              delivery pipelines to ensure features are production-ready.
+              I build end-to-end products with a pragmatic engineering
+              approach — from accessible React and Vue frontends to Laravel
+              APIs and Flutter cross-platform tools. I prioritize clarity,
+              testing and repeatable delivery pipelines so a distributed team
+              can review and ship features with confidence.
             </p>
             <p class="text-gray-700 dark:text-gray-300 mb-4">
-              I have been developing professionally since 2018. My day-to-day
-              includes designing APIs, writing maintainable TypeScript and PHP,
-              shipping tests, and configuring CI/CD workflows to keep releases
-              fast and safe.
+              I've been developing professionally since 2018, coming from a
+              Petroleum Engineering background — a path that shaped how I
+              approached GeoMech, a Flutter app I built for drilling
+              engineers to model mud weight, pore pressure and fracture
+              pressure. I'm an active open-source contributor, with a
+              bug-fix merged into Supabase's monorepo, and I work
+              comfortably in fully remote, async-first teams.
             </p>
             <div class="flex gap-3">
               <a
@@ -614,6 +688,12 @@
       let currentProject = null;
       let currentIndex = 0;
 
+      const PLACEHOLDER_IMAGE =
+        "data:image/svg+xml," +
+        encodeURIComponent(
+          `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280"><rect width="400" height="280" fill="#1f2937"/><text x="200" y="150" font-size="48" font-family="monospace" fill="#818cf8" text-anchor="middle">&lt;/&gt;</text></svg>`
+        );
+
       function shorten(text, length = 100) {
         if (!text) return "";
         if (text.length <= length) return text;
@@ -804,7 +884,13 @@
           return r.json();
         })
         .then((data) => {
-          projects = data;
+          projects = data.map((p) => ({
+            ...p,
+            images:
+              p.images && p.images.length
+                ? p.images
+                : [{ src: PLACEHOLDER_IMAGE, caption: "Preview coming soon" }],
+          }));
           populateGrid();
         })
         .catch((err) => {
